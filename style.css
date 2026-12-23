@@ -14,6 +14,7 @@
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
+  margin: 0;
 }
 body {
   margin: 0;
@@ -33,7 +34,7 @@ body {
   padding: 15px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 80px;
 }
 
 .header {
@@ -81,19 +82,17 @@ body {
   cursor: pointer;
 }
 
-.options li:hover {
-  filter: invert(2);
-  font-size: 35px;
-}
 .options li img {
   width: 40px;
   filter: invert(1);
+}
+.options li:hover {
+  font-size: 35px;
 }
 .options li {
   display: flex;
   align-items: center;
   gap: 10px;
-  transition: filter 0.3s ease;
   transition: font-size 0.2s ease;
 }
 
@@ -112,12 +111,10 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
-  transition: filter 0.3s ease;
   transition: font-size 0.3s ease;
 }
 
 .settings li:hover {
-  filter: invert(2);
   font-size: 35px;
 }
 
@@ -190,16 +187,104 @@ body {
   height: 80px;
   border-radius: 50%;
 }
+
+/* bottom */
+.bottom {
+  display: grid;
+  grid-template-columns: 1fr 4fr 3.3fr;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.bottom img {
+  border-radius: 50px;
+  height: 100px;
+}
+
+.bottom .greet {
+  display: flex;
+  flex-direction: column;
+}
+.bottom .greeting {
+  font-size: 20px;
+  margin: 0;
+}
+
+.name {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.bottom ul {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+
+.bottom ul li button {
+  height: 5vh;
+  width: 7vw;
+  border: 0px;
+  border-radius: 50px;
+  background-color: rgb(33, 139, 209);
+  font-size: 25px;
+  color: white;
+  font-weight: 700;
+}
+
 /* projects */
 
 .projects {
   grid-column: 1;
   grid-row: 2;
-  background-color: black;
+  background-color: rgb(218, 218, 218);
+  padding: 20px;
+  padding-top: 30px;
 }
 
+.project-head {
+  font-size: 25px;
+  margin: 0;
+  font-weight: 500;
+}
+.project-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.project {
+  display: grid;
+  grid-template-columns: 4fr 4fr 2fr;
+  grid-template-rows: 2fr 2fr fr;
+  background-color: rgb(255, 255, 255);
+  padding: 15px;
+  padding-top: 10px;
+  border-radius: 15px;
+  gap: 10px;
+}
+
+.title {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 25px;
+  font-weight: 500;
+}
+.description {
+  grid-column: span 2;
+  grid-row: 2;
+}
+
+.edits {
+  grid-row: 3;
+  display: flex;
+  gap: 20px;
+  grid-column: 3;
+  align-items: center;
+  ali
+}
 .announcements {
-  background-color: brown;
+  background-color: rgb(129, 129, 129);
   grid-column: 2;
   grid-row: 2;
 }
