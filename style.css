@@ -81,13 +81,20 @@ body {
   cursor: pointer;
 }
 
+.options li:hover {
+  filter: invert(2);
+  font-size: 35px;
+}
 .options li img {
   width: 40px;
+  filter: invert(1);
 }
 .options li {
   display: flex;
   align-items: center;
   gap: 10px;
+  transition: filter 0.3s ease;
+  transition: font-size 0.2s ease;
 }
 
 .settings {
@@ -99,6 +106,24 @@ body {
   font-size: 30px;
   font-weight: 500;
   cursor: pointer;
+}
+
+.settings li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: filter 0.3s ease;
+  transition: font-size 0.3s ease;
+}
+
+.settings li:hover {
+  filter: invert(2);
+  font-size: 35px;
+}
+
+.settings li img {
+  width: 40px;
+  filter: invert(1);
 }
 
 .content {
