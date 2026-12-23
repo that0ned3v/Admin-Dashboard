@@ -44,24 +44,30 @@ body {
   align-items: center;
 }
 
-.logo path {
-  fill: white;
-  transition: fill 0.5s ease-out;
+.header h1 {
+  color: white;
+  font-size: 50px;
+  font-weight: 700;
+  transition: color 0.3s ease;
 }
 
-.logo:hover path {
-  fill: black;
+.logo path {
+  fill: white;
+  transition: fill 0.3s ease-out;
+}
+
+.header:hover {
+  h1 {
+    color: rgb(0, 0, 0);
+  }
+  .logo path {
+    fill: black;
+  }
 }
 
 .logo {
   width: 70px;
   height: 70px;
-}
-
-.header h1 {
-  color: white;
-  font-size: 50px;
-  font-weight: 700;
 }
 
 .options {
@@ -73,6 +79,15 @@ body {
   font-size: 30px;
   font-weight: 500;
   cursor: pointer;
+}
+
+.options li img {
+  width: 40px;
+}
+.options li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .settings {
