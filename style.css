@@ -15,6 +15,12 @@
     "Helvetica Neue",
     sans-serif;
   margin: 0;
+  box-sizing: border-box;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
 }
 body {
   margin: 0;
@@ -35,11 +41,12 @@ body {
   display: flex;
   flex-direction: column;
   gap: 80px;
+  padding-top: 40px;
 }
 
 .header {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 20px;
   flex-direction: row;
   align-items: center;
@@ -47,28 +54,13 @@ body {
 
 .header h1 {
   color: white;
-  font-size: 50px;
+  font-size: 45px;
   font-weight: 700;
-  transition: color 0.3s ease;
 }
 
 .logo path {
   fill: white;
-  transition: fill 0.3s ease-out;
-}
-
-.header:hover {
-  h1 {
-    color: rgb(0, 0, 0);
-  }
-  .logo path {
-    fill: black;
-  }
-}
-
-.logo {
-  width: 70px;
-  height: 70px;
+  margin: 0;
 }
 
 .options {
@@ -76,7 +68,7 @@ body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 30px;
   font-size: 30px;
   font-weight: 500;
   cursor: pointer;
@@ -101,7 +93,7 @@ body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 30px;
   font-size: 30px;
   font-weight: 500;
   cursor: pointer;
@@ -238,7 +230,7 @@ body {
 .projects {
   grid-column: 1;
   grid-row: 2;
-  background-color: rgb(218, 218, 218);
+  background-color: rgb(235, 235, 235);
   padding: 20px;
   padding-top: 30px;
 }
@@ -247,6 +239,7 @@ body {
   font-size: 25px;
   margin: 0;
   font-weight: 500;
+  margin-bottom: 20px;
 }
 .project-container {
   display: grid;
@@ -256,16 +249,17 @@ body {
 .project {
   display: grid;
   grid-template-columns: 4fr 4fr 2fr;
-  grid-template-rows: 2fr 2fr fr;
+  grid-template-rows: 1fr 2fr 1fr;
   background-color: rgb(255, 255, 255);
   padding: 15px;
   padding-top: 10px;
+  border-left: 15px solid goldenrod;
   border-radius: 15px;
   gap: 10px;
 }
 
 .title {
-  grid-column: 1;
+  grid-column: 1 span 2;
   grid-row: 1;
   font-size: 25px;
   font-weight: 500;
@@ -277,11 +271,9 @@ body {
 
 .edits {
   grid-row: 3;
-  display: flex;
   gap: 20px;
   grid-column: 3;
   align-items: center;
-  ali
 }
 .announcements {
   background-color: rgb(129, 129, 129);
