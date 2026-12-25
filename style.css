@@ -417,7 +417,7 @@ ul li button:hover {
   height: 2.5rem;
   width: 2.5rem;
   background-color: aqua;
-  grid-row: 1 / span 2;
+  grid-row: 1 / 3;
   align-self: center;
 }
 
